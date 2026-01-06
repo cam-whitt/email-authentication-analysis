@@ -1,20 +1,25 @@
 # Email Header & Authentication Analysis (SPF, DKIM, DMARC)
 
 ## Objective
-Analyze email headers to validate sender authenticity and identify potential spoofing or misconfiguration risks.
+Analyze email headers to validate sender authenticity and identify potential spoofing or email-based identity risks.
 
 ## Scenario
-Suspicious emails were reviewed to determine whether authentication controls (SPF, DKIM, DMARC) were correctly implemented and enforced.
+Suspicious emails were reviewed to determine whether authentication controls were properly configured and enforced.
 
 ## Analysis Performed
-- Reviewed message headers to trace email delivery paths
+- Traced email delivery paths using header fields
 - Validated SPF alignment
-- Checked DKIM signature presence and results
-- Evaluated DMARC policy enforcement
+- Verified DKIM signatures and results
+- Evaluated DMARC policy enforcement and outcomes
 
 ## Findings
-- Identified authentication failures and misconfigurations that could allow spoofing
-- Highlighted risks associated with weak DMARC policies
+- Identified authentication failures and misconfigurations
+- Highlighted conditions that could allow spoofed or untrusted messages
+- Differentiated legitimate misconfiguration from malicious spoofing attempts
+
+## Tools Used
+Email header analysis tools, DNS lookups
 
 ## Why This Matters
-Email authentication failures are a common identity-based attack vector and are routinely investigated by SOC teams as part of phishing and incident triage workflows.
+Email remains a primary identity attack vector. SOC teams regularly analyze headers to assess phishing risk and authentication failures tied to account compromise.
+
